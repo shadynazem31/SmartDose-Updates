@@ -1,9 +1,9 @@
 {
-  "version": "1.0.6",
-  "urlWin10": "https://github.com/shadynazem31/SmartDose-Updates/releases/download/v1.0.6/SmartDose-Setup-Win10.exe",
-  "sha256Win10": "2685e056bdd1c8c92b3bc77fd8a76b0b19c8cde2cb0f1d32cf77aaeff4319625",
-  "urlWin7": "https://github.com/shadynazem31/SmartDose-Updates/releases/download/v1.0.6/SmartDose-Setup-Win7.exe",
-  "sha256Win7": "1f0d4c04c77090846150efa4983baf40fa38cfceb2c28fb733850ce68106bcf8",
-  "urlWin7Update": "https://github.com/shadynazem31/SmartDose-Updates/releases/download/v1.0.6/SmartDose-Update-Win7.exe",
-  "sha256Win7Update": "1e8d1c79929de35b9d9dcef3e59ea2aa2c673bc93d53d3ec01be3408660818c8"
+  "version": "1.0.7",
+  "urlWin10": "https://github.com/shadynazem31/SmartDose-Updates/releases/download/v1.0.7/SmartDose-Setup-Win10.exe",
+  "sha256Win10": "54d6dabfa530e8e4bf7b48af598d4b03e639d5284fb7aec9c69ba6353bbafe0a",
+  "urlWin7": "https://github.com/shadynazem31/SmartDose-Updates/releases/download/v1.0.7/SmartDose-Setup-Win7.exe",
+  "sha256Win7": "126e7293f4c34cb87b31bb28a827c506fcd5e4c396fc96b664e8b94fc8fc4fd4",
+  "urlWin7Update": "https://github.com/shadynazem31/SmartDose-Updates/releases/download/v1.0.7/SmartDose-Update-Win7.exe",
+  "sha256Win7Update": "a1e0f62e007f41ef973a6a9f1c3a33c5fe917b9471cd4819a57653071fb65445"
 }
